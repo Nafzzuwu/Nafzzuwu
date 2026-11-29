@@ -66,7 +66,7 @@
   <img
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nafzzuwu&amp;theme=react-dark&amp;v=2"
     alt="Contribution Graph"
-    width="100%"
+    width="50%"
   />
 </p>
 
