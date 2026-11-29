@@ -63,7 +63,7 @@
 
 ### 📈 Contribution Graph
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nafzzuwu&theme=react-dark" />
+  <img src="[https://github-readme-activity-graph.vercel.app/graph?username=nafzzuwu&theme=react-dark](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nafzzuwu&theme=react-dark)" />
 </p>
 
 ---
